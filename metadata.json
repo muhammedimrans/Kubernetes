@@ -1,0 +1,8 @@
+{
+  "name": "KubeScale",
+  "description": "Interactive beginner-to-advanced Kubernetes learning platform with animated isometric architecture diagrams, live cluster simulations, kubectl CKA labs, YAML references, and Istio service mesh walkthroughs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
